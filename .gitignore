@@ -1,0 +1,13 @@
+node_modules/
+build/
+dist/
+coverage/
+.vercel/
+.DS_Store
+Thumbs.db
+*.log
+*.local
+.env*
+!.env.example
+/.aistudio/
+
